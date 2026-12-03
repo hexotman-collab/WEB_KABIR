@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<title>HEX FF Tools | أدوات فري فاير</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@14.0.2/dist/twemoji.min.js" crossorigin="anonymous"></script>
+<style>
+:root{color-scheme:dark;--bg:#080d1b;--panel:#101a2d;--line:rgba(148,163,184,.15);--muted:#94a3b8;--purple:#8b5cf6;--cyan:#22d3ee}
+*{box-sizing:border-box}
+body{font-family: "Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:#eef2ff;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 8%,rgba(124,58,237,.2),transparent 35%),radial-gradient(ellipse at 90% 35%,rgba(6,182,212,.12),transparent 30%),linear-gradient(135deg,#080d1b,#0b1224 55%,#10152b);z-index:-1}
+.twemoji{height:1.22em;width:1.22em;vertical-align:-.22em;display:inline-block;margin:0 .08em}
+.shell{max-width:1040px;margin:auto}
+.topbar{background:rgba(10,16,31,.72);border:1px solid var(--line);backdrop-filter:blur(18px)}
+.panel{background:linear-gradient(145deg,rgba(19,29,49,.94),rgba(13,22,39,.9));border:1px solid var(--line);box-shadow:0 18px 55px rgba(0,0,0,.18)}
+.panel:hover{border-color:rgba(139,92,246,.35)}
+.field{width:100%;background:rgba(5,11,24,.75);border:1px solid rgba(148,163,184,.22);border-radius:13px;padding:13px 15px;color:#f8fafc;outline:none;transition:.2s}
+.field::placeholder{color:#64748b}
+.field:focus{border-color:#8b5cf6;box-shadow:0 0 0 3px rgba(139,92,246,.14)}
+.btn{border:0;border-radius:13px;padding:12px 16px;font-weight:700;transition:transform .18s,filter .18s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.1)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:linear-gradient(110deg,#7c3aed,#6366f1);color:white;box-shadow:0 8px 24px rgba(99,102,241,.2)}
+.btn-green{background:linear-gradient(110deg,#059669,#10b981);color:white}
+.btn-blue{background:linear-gradient(110deg,#2563eb,#0ea5e9);color:white}
+.btn-red{background:linear-gradient(110deg,#be123c,#e11d48);color:white}
+.section-number{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:rgba(139,92,246,.14);color:#c4b5fd;border:1px solid rgba(167,139,250,.2);font-weight:800;flex:none}
+.status{min-height:20px;overflow-wrap:anywhere}
+.account-box{background:linear-gradient(120deg,rgba(5,150,105,.12),rgba(15,23,42,.7));border:1px solid rgba(16,185,129,.25)}
+.stat{background:rgba(2,8,23,.42);border:1px solid var(--line);border-radius:14px;padding:12px}
+.list-item{background:rgba(2,8,23,.42);border:1px solid var(--line);border-radius:13px;padding:12px}
+.pill{font-size:11px;padding:5px 9px;border-radius:999px;background:rgba(34,211,238,.1);color:#67e8f9;border:1px solid rgba(34,211,238,.16)}
+.footer{color:#64748b}
+@media(max-width:640px){.hero-title{font-size:28px}.panel{border-radius:19px}.btn{padding:12px 10px;font-size:13px}}
+</style>
+</head>
+<body class="px-4 py-5 sm:py-8">
+<div class="shell">
+  <header class="topbar rounded-3xl px-5 py-4 sm:px-7 sm:py-5 mb-7">
+    <div class="flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-12 h-12 rounded-2xl grid place-items-center text-2xl bg-gradient-to-br from-violet-600 to-indigo-500 shadow-lg shadow-violet-950/40">🎮</div>
+        <div class="min-w-0">
+          <div class="font-black tracking-wide text-white text-lg">HEX <span class="text-violet-300">FF TOOLS</span></div>
+          <div class="text-xs text-slate-400 mt-1">لوحة أدوات حساب Free Fire</div>
+        </div>
+      </div>
+      <span class="pill whitespace-nowrap">واجهة الأدوات</span>
+    </div>
+  </header>
+
+  <section class="text-center mb-8 sm:mb-10">
+    <div class="inline-flex items-center gap-2 text-xs text-violet-200 bg-violet-500/10 border border-violet-400/20 rounded-full px-4 py-2 mb-4">✦ أدوات الحساب في مكان واحد</div>
+    <h1 class="hero-title text-3xl sm:text-4xl font-black tracking-tight">تحكّم بحسابك <span class="text-transparent bg-clip-text bg-gradient-to-l from-violet-300 to-cyan-300">بسهولة</span></h1>
+    <p class="text-slate-400 text-sm sm:text-base mt-3 max-w-xl mx-auto leading-7">سجّل الدخول، حدّث البايو، وأدر قائمة الأصدقاء من واجهة واحدة بسيطة وسريعة.</p>
+  </section>
+
+  <main class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+    <section class="panel rounded-3xl p-5 sm:p-6">
+      <div class="flex items-center gap-3 mb-5">
+        <div class="section-number">01</div>
+        <div><h2 class="font-bold text-lg">تسجيل الدخول</h2><p class="text-xs text-slate-400 mt-1">الدخول باستخدام بيانات حساب الضيف</p></div>
+      </div>
+      <div class="space-y-3">
+        <label class="block"><span class="text-xs text-slate-400 mb-2 block">UID الحساب</span><input id="uid" inputmode="numeric" autocomplete="username" placeholder="أدخل UID حساب الضيف" class="field"></label>
+        <label class="block"><span class="text-xs text-slate-400 mb-2 block">كلمة المرور</span><input id="pwd" type="password" autocomplete="current-password" placeholder="أدخل كلمة مرور حساب الضيف" class="field"></label>
+      </div>
+      <button onclick="login()" class="btn btn-primary w-full mt-4">🔐 دخول والحصول على JWT</button>
+      <p id="loginOut" class="status text-xs text-slate-400 mt-3" aria-live="polite"></p>
+      <div id="accountBox" class="account-box hidden rounded-2xl p-4 mt-4">
+        <div class="flex items-center gap-2 text-emerald-300 text-sm font-bold mb-3">✓ تم ربط الحساب بنجاح</div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="stat"><div class="text-xs text-slate-500 mb-1">اسم الحساب</div><div id="botName" class="font-bold text-emerald-300 truncate">—</div></div>
+          <div class="stat"><div class="text-xs text-slate-500 mb-1">الريجون</div><div id="botRegion" class="font-bold text-amber-300">—</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel rounded-3xl p-5 sm:p-6">
+      <div class="flex items-center gap-3 mb-5">
+        <div class="section-number">02</div>
+        <div><h2 class="font-bold text-lg">تغيير البايو</h2><p class="text-xs text-slate-400 mt-1">تحديث الوصف الشخصي للحساب</p></div>
+      </div>
+      <label class="block"><span class="text-xs text-slate-400 mb-2 block">البايو الجديد</span><textarea id="bio" maxlength="179" rows="4" placeholder="اكتب البايو الجديد (أقل من 180 بايت)" class="field resize-y"></textarea></label>
+      <div class="flex justify-between text-xs text-slate-500 mt-2"><span>الحد الأقصى 179 حرفاً تقريباً</span><span>Free Fire</span></div>
+      <button onclick="setBio()" class="btn btn-green w-full mt-4">✦ تحديث البايو</button>
+      <p id="bioOut" class="status text-xs text-slate-400 mt-3" aria-live="polite"></p>
+    </section>
+
+    <section class="panel rounded-3xl p-5 sm:p-6 lg:col-span-2">
+      <div class="flex items-center gap-3 mb-5">
+        <div class="section-number">03</div>
+        <div><h2 class="font-bold text-lg">إدارة الأصدقاء</h2><p class="text-xs text-slate-400 mt-1">إرسال طلبات الصداقة وإدارة قائمتك</p></div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3">
+        <label class="block"><span class="text-xs text-slate-400 mb-2 block">UID اللاعب المستهدف</span><input id="target" inputmode="numeric" placeholder="أدخل UID اللاعب" class="field"></label>
+        <div class="flex items-end gap-2">
+          <button onclick="friend('add')" class="btn btn-blue flex-1 sm:min-w-40">➕ إرسال طلب</button>
+          <button onclick="friend('remove')" class="btn btn-red flex-1 sm:min-w-36">🗑 حذف صديق</button>
+        </div>
+      </div>
+      <p id="friendOut" class="status text-xs text-slate-400 mt-3" aria-live="polite"></p>
+      <div class="border-t border-slate-700/50 mt-5 pt-5">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <div><h3 class="font-bold text-sm">قائمة اللاعبين المضافين</h3><p class="text-xs text-slate-500 mt-1">تُحفظ القائمة على هذا المتصفح</p></div>
+          <button onclick="clearList()" class="text-xs text-rose-300 hover:text-rose-200 px-3 py-2 rounded-xl border border-rose-400/20 bg-rose-500/5">مسح القائمة</button>
+        </div>
+        <ul id="addedList" class="space-y-2"></ul>
+        <div id="emptyMsg" class="text-center rounded-2xl border border-dashed border-slate-700 py-8 text-sm text-slate-500">👥 لا يوجد لاعبون في القائمة حالياً</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer text-center text-xs leading-6 mt-7 pb-3">
+    <p>HEX FF TOOLS · واجهة غير رسمية لأدوات Free Fire</p>
+    <p class="text-amber-400/80 mt-1">⚠️ استخدم الأدوات بمسؤولية؛ قد يؤدي استخدام خدمات غير رسمية إلى تقييد الحساب.</p>
+  </footer>
+</div>
+
+<script>
+let jwt = sessionStorage.getItem("ff_jwt") || "";
+let added = JSON.parse(localStorage.getItem("ff_added") || "[]");
+
+function parseStickers(root = document.body) {
+  if (window.twemoji && root) {
+    twemoji.parse(root, {
+      folder: "svg",
+      ext: ".svg",
+      base: "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/"
+    });
+  }
+}
+function show(id, data) {
+  const el = document.getElementById(id);
+  el.textContent = typeof data === "string" ? data : JSON.stringify(data, null, 2);
+  parseStickers(el);
+}
+function saveAdded() {
+  localStorage.setItem("ff_added", JSON.stringify(added));
+}
+function renderAdded() {
+  const ul = document.getElementById("addedList");
+  const empty = document.getElementById("emptyMsg");
+  ul.replaceChildren();
+  if (!added.length) { empty.style.display = "block"; return; }
+  empty.style.display = "none";
+  added.forEach((item, i) => {
+    const li = document.createElement("li");
+    li.className = "list-item flex items-center justify-between gap-3";
+    const details = document.createElement("div");
+    details.className = "min-w-0";
+    const name = document.createElement("div");
+    name.className = "font-semibold text-slate-100 truncate text-sm";
+    name.textContent = item.name || "⏳ جاري جلب الاسم...";
+    const meta = document.createElement("div");
+    meta.className = "text-xs text-slate-500 mt-1";
+    meta.textContent = "UID: " + item.uid + (item.region ? " • " + item.region : "");
+    details.append(name, meta);
+    const remove = document.createElement("button");
+    remove.className = "text-xs text-rose-300 hover:text-rose-200 shrink-0 px-3 py-2 rounded-lg bg-rose-500/5";
+    remove.textContent = "حذف";
+    remove.onclick = () => removeFromList(i);
+    li.append(details, remove);
+    ul.appendChild(li);
+  });
+  parseStickers(ul);
+}
+function removeFromList(i) { added.splice(i, 1); saveAdded(); renderAdded(); }
+function clearList() {
+  if (!confirm("مسح كل القائمة؟")) return;
+  added = []; saveAdded(); renderAdded();
+}
+async function api(path, body) {
+  try {
+    const r = await fetch(path, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(body)
+    });
+    return await r.json();
+  } catch (e) {
+    return { ok: false, error: "network: " + e.message };
+  }
+}
+async function login() {
+  const uid = document.getElementById("uid").value.trim();
+  const password = document.getElementById("pwd").value.trim();
+  if (!uid || !password) return show("loginOut", "أدخل UID وكلمة المرور");
+  show("loginOut", "⏳ جاري الحصول على JWT...");
+  document.getElementById("accountBox").classList.add("hidden");
+  const res = await api("/api/login", { uid, password });
+  if (res.ok) {
+    jwt = res.jwt;
+    sessionStorage.setItem("ff_jwt", jwt);
+    show("loginOut", "✅ تم الحصول على JWT بنجاح");
+    document.getElementById("accountBox").classList.remove("hidden");
+    document.getElementById("botName").textContent = res.name || "غير معروف";
+    document.getElementById("botRegion").textContent = res.region || "—";
+  } else {
+    show("loginOut", "❌ " + (res.error || JSON.stringify(res)));
+  }
+}
+async function setBio() {
+  if (!jwt) return show("bioOut", "سجّل الدخول أولاً");
+  const bio = document.getElementById("bio").value.trim();
+  if (!bio) return show("bioOut", "اكتب البايو");
+  show("bioOut", "⏳ جاري التحديث...");
+  const res = await api("/api/bio", { jwt, bio });
+  show("bioOut", res.ok ? "✅ تم تحديث البايو" : "❌ " + (res.error || JSON.stringify(res)));
+}
+async function friend(action) {
+  if (!jwt) return show("friendOut", "سجّل الدخول أولاً");
+  const target_uid = parseInt(document.getElementById("target").value.trim());
+  if (!target_uid) return show("friendOut", "أدخل UID صحيح");
+  show("friendOut", "⏳ جاري التنفيذ...");
+  const res = await api("/api/friend", { jwt, target_uid, action });
+  if (!res.ok) {
+    show("friendOut", "❌ " + (res.error || JSON.stringify(res)));
+    return;
+  }
+  if (action === "add") {
+    show("friendOut", `✅ تم إرسال الطلب إلى ${res.name || target_uid}`);
+    if (!added.some(x => x.uid === target_uid)) {
+      added.unshift({ uid: target_uid, name: res.name || null, region: res.region || null });
+      saveAdded(); renderAdded();
+    }
+    if (!res.name) fetchNameFor(target_uid);
+  } else {
+    show("friendOut", "✅ تم الحذف");
+    added = added.filter(x => x.uid !== target_uid);
+    saveAdded(); renderAdded();
+  }
+}
+async function fetchNameFor(uid) {
+  const res = await api("/api/name", { uid });
+  const idx = added.findIndex(x => x.uid === uid);
+  if (idx >= 0 && res.ok) {
+    added[idx].name = res.name;
+    added[idx].region = res.region || added[idx].region;
+    saveAdded(); renderAdded();
+  }
+}
+(function hydrate() {
+  renderAdded();
+  added.forEach(item => { if (!item.name) fetchNameFor(item.uid); });
+  parseStickers();
+})();
+</script>
+</body>
+</html>
